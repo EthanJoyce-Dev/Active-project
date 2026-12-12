@@ -1,4 +1,4 @@
 # Latest pear-desktop-modern release. Pear checks this file and offers the
 # update when it is newer than the installed build.
-version=3.12.1-modern.4
+version=3.12.1-modern.5
 url=https://github.com/EthanJoyce-Dev/pear-desktop-modern/releases/latest
